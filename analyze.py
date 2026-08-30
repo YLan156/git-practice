@@ -13,3 +13,4 @@ if __name__ == "__main__":
     data = [1, 2, 3, 4, 5]
     print(f"mean = {mean(data)}")
     print(f"median = {median(data)}")
+#网页端测试
