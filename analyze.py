@@ -14,6 +14,7 @@ if __name__ == "__main__":
     print(f"mean = {mean(data)}")
     print(f"median = {median(data)}")
 #网页端测试
+
 def std(numbers):
     m = mean(numbers)
     variance = sum((x - m) ** 2 for x in numbers) / len(numbers)
