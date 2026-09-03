@@ -13,3 +13,8 @@ if __name__ == "__main__":
     data = [1, 2, 3, 4, 5]
     print(f"mean = {mean(data)}")
     print(f"median = {median(data)}")
+
+def std(numbers):
+    m = mean(numbers)
+    variance = sum((x - m) ** 2 for x in numbers) / len(numbers)
+    return variance ** 0.5
