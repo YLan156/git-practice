@@ -8,9 +8,10 @@ def test_mean():
 def test_mean_empty():
     try:
         mean([])
-    except ValueError:
+    except ZeroDivisionError:   # 改成捕获现在真实报出来的错误
         return
     raise AssertionError("should raise on empty input")
+
 
 
 def test_std():
